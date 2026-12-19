@@ -2,6 +2,36 @@
 
 一个可阅读、可操作的个人项目与手记档案。新版以石墨黑、冷薄荷与象牙白构成终端界面，将原有两段动效放映章的空间卡片、线框装配、径向扫描与折叠菱形转场融入真实首页。
 
+<!-- theater-ahyeon-readme-refresh: 2026-12-19 -->
+
+## At a glance
+
+Cinematic personal portfolio, Markdown blog and native motion studies
+
+| | |
+| --- | --- |
+| Primary technology | JavaScript / TypeScript |
+| Default branch | `main` |
+| Local start | `npm install && npm run dev` |
+
+### Repository map
+
+```text
+build.mjs
+check.mjs
+DESIGN.md
+package-lock.json
+package.json
+posts/
+preview.mjs
+public/
+```
+
+### Documentation
+
+Continue with the detailed sections in this README.
+
+---
 ## 本地运行
 
 需要 Node.js 22 或更新版本：
